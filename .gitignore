@@ -1,0 +1,28 @@
+# dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# production
+build
+dist
+
+# local env files
+.env
+.env*.local
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# system files
+.DS_Store
+Thumbs.db
+
+# local development files
+dev-server*.log
+dev-server*.err.log
+*.tsbuildinfo
